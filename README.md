@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name: | jaikumar saravanan  | **Reg. No.: 26016813 |  |
+| Name: | jaikumar saravanan  | Reg. No.: 26016813 |  |
 |---|---|---|---|
-| **Date: 3/12/2026 | | **Batch: 26ODJ121 | |
+| Date: 3/12/2026 | | Batch: 26ODJ121 | |
 
 ---
 
